@@ -1,0 +1,12 @@
+spring:
+  config:
+      import: optional:file:.env[.properties]
+  application:
+    name: spring.security
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
