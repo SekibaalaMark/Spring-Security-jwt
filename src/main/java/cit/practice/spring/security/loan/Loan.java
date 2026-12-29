@@ -3,7 +3,9 @@ package cit.practice.spring.security.loan;
 import cit.practice.spring.security.book.Book;
 import cit.practice.spring.security.user.User;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 
@@ -14,6 +16,7 @@ import java.time.LocalDateTime;
 @Table(name = "loans")
 @Getter
 @Setter
+@NoArgsConstructor
 public class Loan {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
