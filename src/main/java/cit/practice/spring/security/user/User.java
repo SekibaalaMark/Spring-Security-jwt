@@ -24,6 +24,10 @@ public class User {
     @Column(nullable = false, unique = true)
     private String username;
 
+    @NotBlank
+    @Column(nullable = false, unique = true)
+    private String password;
+
     @Column(unique = true)
     private String ninNumber;
 
